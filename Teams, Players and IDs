@@ -1,0 +1,9 @@
+var ID = 1; {
+for (var team = 1; team < 6; team++) {
+  for (var player = 1; player < 5; player++) {
+   gs.info('Done team=' + team + ' player=' + player + ' ID=' + ID);
+++ID;
+  }
+}
+
+}
